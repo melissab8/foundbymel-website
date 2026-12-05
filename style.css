@@ -1,0 +1,50 @@
+/* Found by Mel – shared styles. Deep pink lead, mustard and green accents, warm cream ground. */
+:root{--pink:#A3485E;--pink-dark:#7A3245;--green:#2F4A3A;--mustard:#E8B04A;--cream:#F6F1E9;--card:#FFFDF9;--line:#E6DCCD;--ink:#2B2420;--muted:#5E554E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:Outfit,'DM Sans',sans-serif;line-height:1.1;margin:0}
+a{color:var(--pink)}a:hover{color:var(--pink-dark)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo-word{font-family:Outfit,sans-serif;font-size:30px;font-weight:700;letter-spacing:-1px;line-height:1;display:block}
+.logo-word span{font-weight:300;color:var(--green)}
+.logo-tag{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted)}
+.nav{display:flex;flex-wrap:wrap;gap:22px;font-weight:500}
+.nav a{color:var(--green);text-decoration:none;padding:8px 0}
+.nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn-pink{background:var(--pink);color:var(--cream)}.btn-pink:hover{background:var(--pink-dark);color:var(--cream)}
+.btn-line{border:1.5px solid var(--green);color:var(--green)}
+.hero{padding:48px 0 56px}
+.hero h1{font-size:clamp(40px,6vw,60px);font-weight:400;letter-spacing:-1px;margin-bottom:20px;max-width:14ch}
+.hero p{font-size:19px;color:var(--muted);max-width:560px;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.section{padding:56px 0}
+.section h2{font-size:34px;font-weight:600;margin-bottom:10px}
+.lede{color:var(--muted);margin:0 0 28px;max-width:640px}
+.shelves{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.shelf{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.shelf h3{font-size:22px;font-weight:600}
+.shelf p{margin:0;color:var(--muted);font-size:16px}
+.chip{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.chip-own{background:var(--green);color:var(--cream)}
+.chip-soon{background:#F3E3C3;color:#6A4512}
+.shelf .btn{margin-top:auto;align-self:flex-start}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.how h3{font-size:20px;margin-bottom:6px;color:var(--green)}
+.how p{margin:0;color:var(--muted)}
+.band{background:var(--pink);color:var(--cream)}
+.band h2{color:var(--cream)}
+.band p{color:#FBEAEE}
+.band .btn{background:var(--mustard);color:var(--ink)}
+.prose{max-width:720px;padding:40px 0 64px}
+.prose h1{font-size:44px;font-weight:600;margin-bottom:16px}
+.prose h2{font-size:24px;font-weight:600;margin:32px 0 8px;color:var(--green)}
+.prose p,.prose li{color:#3F3832}
+.note{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.site-foot{border-top:1px solid #E0D5C5;font-size:15px;color:var(--muted)}
+.site-foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:28px;padding-bottom:28px}
+.site-foot nav{display:flex;flex-wrap:wrap;gap:18px}
+.disclose{font-size:14px;color:var(--muted);margin:0}
+@media (max-width:600px){.logo-word{font-size:26px}.nav{gap:16px}.section{padding:40px 0}}

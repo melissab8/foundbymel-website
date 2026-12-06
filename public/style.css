@@ -73,4 +73,7 @@ a{color:var(--pink)}a:hover{color:var(--pink-dark)}
 .feature-card h2{font-size:34px;font-weight:600;color:var(--cream);margin-bottom:10px}
 .feature-card p{color:#FBEAEE;max-width:680px;margin:0 0 22px}
 .feature-card .btn{background:var(--mustard);color:var(--ink)}
+.feature-card .btn-ghost{background:transparent;border:1.5px solid var(--cream);color:var(--cream)}
+.feature-tag{font-family:Outfit,sans-serif;font-size:21px!important;color:var(--cream)!important;margin-bottom:10px!important}
+.feature-small{font-size:13px!important;margin:18px 0 0!important}.feature-small a{color:var(--cream)}
 @media (max-width:600px){.feature-card{padding:28px 24px}.picks{grid-template-columns:1fr}.logo-word{font-size:26px}.nav{gap:16px}.section{padding:40px 0}}

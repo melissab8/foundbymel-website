@@ -69,7 +69,9 @@ a{color:var(--pink)}a:hover{color:var(--pink-dark)}
 .chip-aff{background:#F4DDE2;color:var(--pink-dark)}
 .chip-own-light{display:inline-block;margin-bottom:12px;background:var(--cream);color:var(--pink-dark)}
 .feature{padding:8px 0 28px}
-.feature-card{background:var(--pink);color:var(--cream);border-radius:24px;padding:36px 40px}
+.feature-card{background:var(--pink);color:var(--cream);border-radius:24px;padding:36px 40px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.feature-img{width:100%;height:auto;border-radius:18px}
+@media (max-width:860px){.feature-card{grid-template-columns:1fr}}
 .feature-card h2{font-size:34px;font-weight:600;color:var(--cream);margin-bottom:10px}
 .feature-card p{color:#FBEAEE;max-width:680px;margin:0 0 22px}
 .feature-card .btn{background:var(--mustard);color:var(--ink)}

@@ -1,0 +1,213 @@
+[
+  {
+    "id": "back-to-strong-1",
+    "product": "back-to-strong",
+    "status": "posted",
+    "posted_on": "2026-12-07",
+    "image": "https://foundbymel.co.uk/images/pins/back-to-strong.jpg"
+  },
+  {
+    "id": "sports-bra-1",
+    "product": "sports-bra",
+    "status": "posted",
+    "posted_on": "2026-12-09",
+    "image": "https://foundbymel.co.uk/images/pins/sports-bra.jpg"
+  },
+  {
+    "id": "creatine-1",
+    "product": "creatine",
+    "status": "posted",
+    "posted_on": "2026-12-10",
+    "image": "https://foundbymel.co.uk/images/pins/creatine.jpg"
+  },
+  {
+    "id": "grip-socks-1",
+    "product": "grip-socks",
+    "status": "posted",
+    "posted_on": "2026-12-11",
+    "image": "https://foundbymel.co.uk/images/pins/grip-socks.jpg"
+  },
+  {
+    "id": "headphones-1",
+    "product": "headphones",
+    "status": "posted",
+    "posted_on": "2026-12-12",
+    "image": "https://foundbymel.co.uk/images/pins/headphones-hero.jpg"
+  },
+  {
+    "id": "lifting-gloves-1",
+    "product": "lifting-gloves",
+    "status": "posted",
+    "posted_on": "2026-12-13",
+    "image": "https://foundbymel.co.uk/images/pins/lifting-gloves.jpg"
+  },
+  {
+    "id": "headphones-2",
+    "product": "headphones",
+    "status": "scheduled",
+    "scheduled_for": "2026-12-14T20:00",
+    "note": "Buffer shows a Pinterest 'Source URL' error on this one",
+    "image": "https://foundbymel.co.uk/images/pins/headphones-before-after.jpg"
+  },
+  {
+    "id": "water-bottle-1",
+    "product": "water-bottle",
+    "photo": "pins/photos/water-bottle.png",
+    "bg": "cream",
+    "badge": [
+      "Mel's",
+      "pick"
+    ],
+    "kicker": "treadmill essential ♡",
+    "head": [
+      [
+        [
+          "No more water",
+          0
+        ]
+      ],
+      [
+        [
+          "down your ",
+          0
+        ],
+        [
+          "chin",
+          1
+        ]
+      ]
+    ],
+    "chips": [
+      "Straw lid",
+      "Slim 73mm",
+      "Leak-proof",
+      "Insulated"
+    ],
+    "cta": "See why I picked it →",
+    "title": "Straw water bottle for the gym – fits treadmill holders",
+    "description": "No more water down your chin on the treadmill. This insulated bottle has a straw lid, a carry loop and a washable straw, and at 73mm wide it's slim enough for most treadmill and cross-trainer holders. Leak-proof and dishwasher safe, in lots of sizes and colours. More gym bag picks on Found by Mel. Image made with AI. #ad #gymessentials #gymbottle",
+    "alt": "Blush pink insulated water bottle with straw lid on a gym bench",
+    "status": "ready"
+  },
+  {
+    "id": "protein-shaker-1",
+    "product": "protein-shaker",
+    "photo": "pins/photos/protein-shaker.png",
+    "bg": "blush",
+    "badge": [
+      "ice",
+      "cold"
+    ],
+    "kicker": "for ice-cold shakes ♡",
+    "head": [
+      [
+        [
+          "The shaker that",
+          0
+        ]
+      ],
+      [
+        [
+          "doesn't ",
+          0
+        ],
+        [
+          "smell",
+          1
+        ]
+      ]
+    ],
+    "chips": [
+      "Stainless steel",
+      "Keeps it cold",
+      "Whisk ball"
+    ],
+    "cta": "Shop my gym bag edit →",
+    "title": "Stainless steel protein shaker – ice cold, no smell",
+    "description": "Like your protein shake ice cold? This stainless steel shaker keeps your milk or water cool and washes clean with no lingering smell, unlike plastic. It comes with a whisk ball for smooth, lump-free shakes, and that pink is too cute. More gym bag picks on Found by Mel. Image made with AI. #ad #proteinshaker #pinkgymaesthetic",
+    "alt": "Pink stainless steel protein shaker with whisk ball on a gym bench",
+    "status": "ready"
+  },
+  {
+    "id": "gym-bag-1",
+    "product": "gym-bag",
+    "photo": "pins/photos/gym-bag.png",
+    "bg": "cream",
+    "badge": [
+      "Mel's",
+      "pick"
+    ],
+    "kicker": "look at the style…",
+    "head": [
+      [
+        [
+          "A gym bag that's",
+          0
+        ]
+      ],
+      [
+        [
+          "actually ",
+          1
+        ],
+        [
+          "pretty",
+          0
+        ]
+      ]
+    ],
+    "chips": [
+      "Shoe section",
+      "Wet pocket",
+      "Toiletry pouch"
+    ],
+    "cta": "See all the colours →",
+    "title": "Crossover gym bag with toiletry pouch – pretty and practical",
+    "description": "A gym bag that's actually pretty. The crossover design has a yoga mat holder, a ventilated shoe compartment, a separate wet section, a matching toiletry bag and a strap that slides over your suitcase handle for travel. In cream, grey, green or black. More gym bag picks on Found by Mel. Image made with AI. #ad #gymbag #gymessentials",
+    "alt": "Cream crossover gym bag with matching toiletry pouch on a gym bench",
+    "status": "ready"
+  },
+  {
+    "id": "shoulder-bag-1",
+    "product": "shoulder-bag",
+    "photo": "pins/photos/shoulder-bag.png",
+    "bg": "blush",
+    "badge": [
+      "class",
+      "days"
+    ],
+    "kicker": "pilates, then coffee ♡",
+    "head": [
+      [
+        [
+          "The ",
+          0
+        ],
+        [
+          "little",
+          1
+        ],
+        [
+          " gym bag",
+          0
+        ]
+      ],
+      [
+        [
+          "for class days",
+          0
+        ]
+      ]
+    ],
+    "chips": [
+      "Bottle pocket",
+      "Mat straps",
+      "Padded strap"
+    ],
+    "cta": "Shop my gym bag edit →",
+    "title": "Slouchy shoulder gym bag for Pilates and classes",
+    "description": "For the days you don't need a huge gym bag. This smaller bag has a padded adjustable strap, a side pocket for your water bottle, a front zip pocket and straps underneath for your yoga mat. Pilates, a class, or gym then coffee. More gym bag picks on Found by Mel. Image made with AI. #ad #pilatesbag #gymbag",
+    "alt": "Blush pink slouchy shoulder gym bag with a bottle in the side pocket",
+    "status": "ready"
+  }
+]

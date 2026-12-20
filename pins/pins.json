@@ -44,10 +44,11 @@
   {
     "id": "headphones-2",
     "product": "headphones",
-    "status": "scheduled",
+    "status": "posted",
     "scheduled_for": "2026-12-14T20:00",
-    "note": "Buffer shows a Pinterest 'Source URL' error on this one",
-    "image": "https://foundbymel.co.uk/images/pins/headphones-before-after.jpg"
+    "note": "Buffer shows a Pinterest 'Source URL' error on this one (went out 14 Dec, no error showing now)",
+    "image": "https://foundbymel.co.uk/images/pins/headphones-before-after.jpg",
+    "posted_on": "2026-12-14"
   },
   {
     "id": "water-bottle-1",
@@ -87,9 +88,10 @@
     "title": "Straw water bottle for the gym – fits treadmill holders",
     "description": "No more water down your chin on the treadmill. This insulated bottle has a straw lid, a carry loop and a washable straw, and at 73mm wide it's slim enough for most treadmill and cross-trainer holders. Leak-proof and dishwasher safe, in lots of sizes and colours. More gym bag picks on Found by Mel. Image made with AI. #ad #gymessentials #gymbottle",
     "alt": "Blush pink insulated water bottle with straw lid on a gym bench",
-    "status": "scheduled",
+    "status": "posted",
     "scheduled_for": "2026-12-16T14:37",
-    "buffer_post": "6b1f1175bee0e9daae064db0"
+    "buffer_post": "6b1f1175bee0e9daae064db0",
+    "posted_on": "2026-12-16"
   },
   {
     "id": "protein-shaker-1",
@@ -128,7 +130,9 @@
     "title": "Stainless steel protein shaker – ice cold, no smell",
     "description": "Like your protein shake ice cold? This stainless steel shaker keeps your milk or water cool and washes clean with no lingering smell, unlike plastic. It comes with a whisk ball for smooth, lump-free shakes, and that pink is too cute. More gym bag picks on Found by Mel. Image made with AI. #ad #proteinshaker #pinkgymaesthetic",
     "alt": "Pink stainless steel protein shaker with whisk ball on a gym bench",
-    "status": "ready"
+    "status": "scheduled",
+    "scheduled_for": "2026-12-23T14:37",
+    "buffer_post": "6b281384cdca2b4c2a9f6a88"
   },
   {
     "id": "gym-bag-1",
@@ -167,9 +171,10 @@
     "title": "Crossover gym bag with toiletry pouch – pretty and practical",
     "description": "A gym bag that's actually pretty. The crossover design has a yoga mat holder, a ventilated shoe compartment, a separate wet section, a matching toiletry bag and a strap that slides over your suitcase handle for travel. In cream, grey, green or black. More gym bag picks on Found by Mel. Image made with AI. #ad #gymbag #gymessentials",
     "alt": "Cream crossover gym bag with matching toiletry pouch on a gym bench",
-    "status": "scheduled",
+    "status": "posted",
     "scheduled_for": "2026-12-17T20:34",
-    "buffer_post": "6b1f117b409ff95798959276"
+    "buffer_post": "6b1f117b409ff95798959276",
+    "posted_on": "2026-12-17"
   },
   {
     "id": "shoulder-bag-1",
@@ -212,6 +217,8 @@
     "title": "Slouchy shoulder gym bag for Pilates and classes",
     "description": "For the days you don't need a huge gym bag. This smaller bag has a padded adjustable strap, a side pocket for your water bottle, a front zip pocket and straps underneath for your yoga mat. Pilates, a class, or gym then coffee. More gym bag picks on Found by Mel. Image made with AI. #ad #pilatesbag #gymbag",
     "alt": "Blush pink slouchy shoulder gym bag with a bottle in the side pocket",
-    "status": "ready"
+    "status": "scheduled",
+    "scheduled_for": "2026-12-24T20:34",
+    "buffer_post": "6b28138acdca2b4c2a9f6cfa"
   }
 ]

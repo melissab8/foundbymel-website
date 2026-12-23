@@ -220,5 +220,38 @@
     "status": "scheduled",
     "scheduled_for": "2026-12-24T20:34",
     "buffer_post": "6b28138acdca2b4c2a9f6cfa"
+  },
+  {
+    "id": "back-to-strong-2",
+    "product": "back-to-strong",
+    "style": "dotted notebook checklist",
+    "headline": "Your workouts, finally in one app",
+    "title": "Simple gym planner app – add your own workouts",
+    "description": "Your gym workouts, planned and tracked in one app. Add your own workouts, log your sets, track your progress and let the rest timer kick in automatically. One-off payment, no subscription, and it works offline. It's my own app and I've put it on my Gym Essentials shelf at Found by Mel. #gymplanner #workouttracker",
+    "alt": "Back to Strong guide and gym app shown on a notebook-style checklist",
+    "status": "ready",
+    "scheduled_for": "2026-12-25T20:34"
+  },
+  {
+    "id": "sports-bra-2",
+    "product": "sports-bra",
+    "style": "magazine cover, photo to the edges on plum",
+    "headline": "Straps that don't dig in",
+    "title": "Cross-back sports bra with adjustable straps",
+    "description": "A sports bra with straps that don't dig in. This cross-back one is in my gym bag because it feels more supportive: adjustable straps, smooth breathable fabric and a neckline that's not too high and not too low. More gym bag essentials on Found by Mel. #ad #sportsbra #gymoutfit",
+    "alt": "Back view of a black cross-back sports bra worn at the gym",
+    "status": "ready",
+    "scheduled_for": "2026-12-26T20:34"
+  },
+  {
+    "id": "grip-socks-2",
+    "product": "grip-socks",
+    "style": "round photo with handwritten callouts",
+    "headline": "Forgot your Pilates socks? Never again",
+    "title": "Pilates grip socks – 3 pairs with a bag",
+    "description": "Leave a pair in your gym bag and never get caught out in class again. These Pilates grip socks come as three pairs in a cotton bag, with pretty grip across almost the whole sole and an ankle cut for full movement. More gym bag essentials on Found by Mel. #ad #pilatessocks #gripsocks",
+    "alt": "Pink, white and black Pilates grip socks with patterned soles",
+    "status": "ready",
+    "scheduled_for": "2026-12-27T20:34"
   }
 ]

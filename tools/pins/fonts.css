@@ -1,0 +1,12 @@
+@import "node_modules/@fontsource/playfair-display/700.css";
+@import "node_modules/@fontsource/playfair-display/700-italic.css";
+@import "node_modules/@fontsource/caveat/600.css";
+@import "node_modules/@fontsource/dm-sans/500.css";
+@import "node_modules/@fontsource/dm-sans/700.css";
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--cream:#faf6f1;--blushbg:#fbe8ec;--blush:#f6c4d0;--plum:#a3485e;--ink:#1e1a1c;--foot:#201c1d}
+body{width:1000px;height:1500px;overflow:hidden;position:relative;font-family:"DM Sans";font-weight:500;color:var(--ink)}
+h1{font-family:"Playfair Display";font-weight:700;letter-spacing:-.01em}
+h1 i{color:var(--plum)}
+.script{font-family:"Caveat";font-weight:600}
+.brand{display:flex;align-items:center;gap:16px;font-size:36px}.brand b{font-weight:700}

@@ -256,5 +256,82 @@
     "status": "scheduled",
     "scheduled_for": "2026-12-27T20:34",
     "buffer_post": "6b2bae1617fd51e0afd63b2c"
+  },
+  {
+    "id": "creatine-2",
+    "product": "creatine",
+    "style": "morning routine timeline with square photo",
+    "headline": "It goes in my morning coffee",
+    "title": "Creatine in my morning coffee – unflavoured and vegan",
+    "description": "My easy morning habit: coffee on, creatine stirred in, then off to the gym. This pure monohydrate is unflavoured and dissolves easily, so I don't taste it. 90 servings in a pouch, vegan and UK certified. It's on my Gym Essentials shelf at Found by Mel. #ad #creatine #morningroutine",
+    "alt": "Pouch of Nutrition Geeks pure creatine monohydrate above a three-step morning routine",
+    "status": "ready",
+    "scheduled_for": "2026-12-28T20:34"
+  },
+  {
+    "id": "lifting-gloves-2",
+    "product": "lifting-gloves",
+    "style": "big-type quote on plum with round photo",
+    "headline": "The barbell used to leave my palms sore",
+    "title": "Padded lifting gloves with wrist straps for women",
+    "description": "Sore palms after barbell work? These padded gloves are a staple in my gym bag now. There's a towelling panel for wiping sweat and a wrist strap that keeps them snug. Mine are black, and they come in pink too. Find them on my Gym Essentials shelf. Image made with AI. #ad #liftinggloves #strengthtraining",
+    "alt": "Hand in a pink fingerless lifting glove gripping a kettlebell, under a quote about sore palms",
+    "status": "ready",
+    "scheduled_for": "2026-12-29T20:34"
+  },
+  {
+    "id": "headphones-3",
+    "product": "headphones",
+    "style": "side-by-side two modes comparison",
+    "headline": "Tune out, or tune in?",
+    "title": "Over-ear gym headphones with noise cancelling",
+    "description": "Some days I want my zone, some days I need to hear the room. My Beats over-ear headphones do both, with noise cancelling and transparency mode. They're sweat-resistant and comfy, and I use them for work calls after the gym too. The pink cushions are a swap-on extra, sold separately. More on Found by Mel. #ad #gymheadphones #workoutmusic",
+    "alt": "Black over-ear headphones with pink ear cushions, comparing noise cancelling and transparency mode",
+    "status": "ready",
+    "scheduled_for": "2026-12-30T20:34"
+  },
+  {
+    "id": "water-bottle-2",
+    "product": "water-bottle",
+    "style": "numbered reasons list beside tall photo",
+    "headline": "4 reasons I picked this bottle",
+    "title": "4 reasons to try a straw water bottle at the gym",
+    "description": "Why this bottle made my shelf: a straw lid, a 73mm width that fits most treadmill and cross-trainer holders, insulation to keep water cool, and it's leak-proof and dishwasher safe. Pick your size and colour. See it on Gym Essentials at Found by Mel. Image made with AI. #ad #waterbottle #gymbagessentials",
+    "alt": "Tall pink insulated straw bottle beside a numbered list of four features",
+    "status": "ready",
+    "scheduled_for": "2026-12-31T20:34"
+  },
+  {
+    "id": "gym-bag-2",
+    "product": "gym-bag",
+    "style": "bento grid of photo crops and text tiles",
+    "headline": "Gym today, weekend away next",
+    "title": "Gym bag with shoe section that doubles for weekends away",
+    "description": "One bag for the gym and the weekend away. It has a ventilated shoe section, a separate wet pocket, a yoga mat holder, a matching toiletry pouch and a strap that slides over your suitcase handle. Cream caught my eye, and there's grey, green and black too. On my shelf at Found by Mel. Image made with AI. #ad #weekendbag #gymbag",
+    "alt": "Cream crossover gym bag and toiletry pouch in a grid with its features listed",
+    "status": "ready",
+    "scheduled_for": "2027-01-01T20:34"
+  },
+  {
+    "id": "protein-shaker-2",
+    "product": "protein-shaker",
+    "style": "giant type poster with pill-shaped photo",
+    "headline": "Ice cold.",
+    "title": "Pink stainless steel shaker for an ice-cold protein shake",
+    "description": "New year, warm protein shake? No thank you. This stainless steel shaker helps your milk or water stay cool for after your workout, washes clean without hanging on to smells and comes with a whisk ball to beat the lumps. It's on my Gym Essentials shelf at Found by Mel. Image made with AI. #ad #proteinshake #gymmusthaves",
+    "alt": "Pink stainless steel shaker, lid and whisk ball under large words saying Ice cold",
+    "status": "ready",
+    "scheduled_for": "2027-01-02T20:34"
+  },
+  {
+    "id": "shoulder-bag-2",
+    "product": "shoulder-bag",
+    "style": "class-day ticket with perforated stub",
+    "headline": "Your class day ticket",
+    "title": "Small shoulder gym bag with yoga mat straps",
+    "description": "Class day, sorted. This slouchy shoulder bag carries your mat in the straps underneath and your bottle in the side pocket, with a front zip pocket and a padded adjustable strap. Ideal when a big gym bag is too much. See it on Gym Essentials at Found by Mel. Image made with AI. #ad #pilatesessentials #yogabag",
+    "alt": "Pink slouchy shoulder gym bag on a ticket design reading Pilates, mat and bottle, then coffee",
+    "status": "ready",
+    "scheduled_for": "2027-01-03T20:34"
   }
 ]
